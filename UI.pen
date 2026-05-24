@@ -1,0 +1,782 @@
+{
+  "version": "2.11",
+  "children": [
+    {
+      "type": "frame",
+      "id": "CGhBl",
+      "x": 0,
+      "y": 0,
+      "name": "01-欢迎页",
+      "width": 375,
+      "height": 812,
+      "fill": "#FAF7F2",
+      "layout": "vertical",
+      "gap": 20,
+      "padding": 24,
+      "children": [
+        {
+          "type": "frame",
+          "id": "ipDJW",
+          "name": "header",
+          "width": "fill_container",
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "Iab60",
+              "fill": "#2D3142",
+              "content": "色彩记忆",
+              "fontFamily": "Inter",
+              "fontSize": 28,
+              "fontWeight": "700"
+            },
+            {
+              "type": "frame",
+              "id": "H1NSO",
+              "name": "setBtn",
+              "width": 48,
+              "height": 48,
+              "fill": "#E8E4DE",
+              "cornerRadius": 24,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "YJWZ0",
+                  "fill": "#2D3142",
+                  "content": "设",
+                  "fontFamily": "Inter",
+                  "fontSize": 18,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "DepQM",
+          "name": "hero",
+          "width": "fill_container",
+          "height": 280,
+          "fill": "#E07A5F",
+          "cornerRadius": 20,
+          "layout": "vertical",
+          "gap": 12,
+          "padding": 20,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "pU5vF",
+              "fill": "#FFFFFF",
+              "content": "翻开相同颜色",
+              "fontFamily": "Inter",
+              "fontSize": 22,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "l3e4K",
+              "fill": "#FFE8E0",
+              "content": "训练记忆力与专注力",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "KoeOI",
+          "fill": "#6B7280",
+          "textGrowth": "fixed-width",
+          "width": "fill_container",
+          "content": "3x4 经典配对 · 6 种颜色",
+          "textAlign": "center",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "QUEXV",
+          "name": "startBtn",
+          "width": "fill_container",
+          "height": 56,
+          "fill": "#E07A5F",
+          "cornerRadius": 16,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "thIFz",
+              "fill": "#FFFFFF",
+              "content": "开始游戏",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "600"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "v3KUo9",
+          "name": "secBtn",
+          "width": "fill_container",
+          "height": 52,
+          "fill": "#FFFFFF",
+          "cornerRadius": 16,
+          "stroke": {
+            "thickness": 2,
+            "fill": "#E07A5F"
+          },
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "P7Frd",
+              "fill": "#E07A5F",
+              "content": "练习模式",
+              "fontFamily": "Inter",
+              "fontSize": 18,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "Z0elJ",
+      "x": 395,
+      "y": 0,
+      "name": "02-游戏主屏",
+      "width": 375,
+      "height": 812,
+      "fill": "#FAF7F2",
+      "layout": "vertical",
+      "gap": 12,
+      "padding": 16,
+      "children": [
+        {
+          "type": "frame",
+          "id": "JQMdm",
+          "name": "topBar",
+          "width": "fill_container",
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "e8l7lj",
+              "fill": "#2D3142",
+              "content": "第 1 关",
+              "fontFamily": "Inter",
+              "fontSize": 22,
+              "fontWeight": "700"
+            },
+            {
+              "type": "frame",
+              "id": "oHiJo",
+              "name": "stats",
+              "gap": 12,
+              "children": [
+                {
+                  "type": "text",
+                  "id": "mkxO2",
+                  "fill": "#6B7280",
+                  "content": "步数 12",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "text",
+                  "id": "U0Y09x",
+                  "fill": "#E07A5F",
+                  "content": "连击 x3",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "m50ikC",
+              "name": "pauseBtn",
+              "width": 44,
+              "height": 44,
+              "fill": "#E8E4DE",
+              "cornerRadius": 12,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "r3Mvn4",
+                  "fill": "#2D3142",
+                  "content": "II",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Ol2Oh",
+          "name": "grid",
+          "width": "fill_container",
+          "height": "fill_container",
+          "layout": "vertical",
+          "gap": 10,
+          "justifyContent": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "KUWGH",
+              "name": "row1",
+              "gap": 10,
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "n3eCaf",
+                  "name": "c1",
+                  "width": 78,
+                  "height": 100,
+                  "fill": "#C45C4A",
+                  "cornerRadius": 12
+                },
+                {
+                  "type": "frame",
+                  "id": "A8mM6V",
+                  "name": "c2",
+                  "width": 78,
+                  "height": 100,
+                  "fill": "#E8E4DE",
+                  "cornerRadius": 12
+                },
+                {
+                  "type": "frame",
+                  "id": "AYWP3",
+                  "name": "c3",
+                  "width": 78,
+                  "height": 100,
+                  "fill": "#E8E4DE",
+                  "cornerRadius": 12
+                },
+                {
+                  "type": "frame",
+                  "id": "x3nVIH",
+                  "name": "c4",
+                  "width": 78,
+                  "height": 100,
+                  "fill": "#3D5A80",
+                  "cornerRadius": 12
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "Q2o2Pk",
+              "name": "row2",
+              "gap": 10,
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "miKEG",
+                  "width": 78,
+                  "height": 100,
+                  "fill": "#E8E4DE",
+                  "cornerRadius": 12
+                },
+                {
+                  "type": "frame",
+                  "id": "a3KKCa",
+                  "width": 78,
+                  "height": 100,
+                  "fill": "#F2CC8F",
+                  "cornerRadius": 12
+                },
+                {
+                  "type": "frame",
+                  "id": "Bl7fT",
+                  "width": 78,
+                  "height": 100,
+                  "fill": "#E8E4DE",
+                  "cornerRadius": 12
+                },
+                {
+                  "type": "frame",
+                  "id": "DzttJ",
+                  "width": 78,
+                  "height": 100,
+                  "fill": "#81B29A",
+                  "cornerRadius": 12
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ljmXV",
+              "name": "row3",
+              "gap": 10,
+              "justifyContent": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "DoXcK",
+                  "width": 78,
+                  "height": 100,
+                  "fill": "#E8E4DE",
+                  "cornerRadius": 12
+                },
+                {
+                  "type": "frame",
+                  "id": "pMC6Z",
+                  "width": 78,
+                  "height": 100,
+                  "fill": "#C45C4A",
+                  "cornerRadius": 12
+                },
+                {
+                  "type": "frame",
+                  "id": "D3hbc",
+                  "width": 78,
+                  "height": 100,
+                  "fill": "#9B5DE5",
+                  "cornerRadius": 12
+                },
+                {
+                  "type": "frame",
+                  "id": "B54hL",
+                  "width": 78,
+                  "height": 100,
+                  "fill": "#E8E4DE",
+                  "cornerRadius": 12
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "D2zUnv",
+          "name": "hint",
+          "width": "fill_container",
+          "height": 48,
+          "fill": "#FFF8E7",
+          "cornerRadius": 12,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "yFo3y",
+              "fill": "#8B6914",
+              "content": "点击两张卡片，找出相同颜色",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "z3jJy",
+      "x": 790,
+      "y": 0,
+      "name": "03-配对反馈",
+      "width": 375,
+      "height": 812,
+      "fill": "#FAF7F2",
+      "layout": "none",
+      "children": [
+        {
+          "type": "frame",
+          "id": "eS5QC",
+          "x": 0,
+          "y": 0,
+          "width": 375,
+          "height": 812,
+          "fill": "#00000040"
+        },
+        {
+          "type": "frame",
+          "id": "tRdGH",
+          "x": 40,
+          "y": 280,
+          "name": "modal",
+          "width": 295,
+          "height": 200,
+          "fill": "#FFFFFF",
+          "cornerRadius": 20,
+          "layout": "vertical",
+          "gap": 16,
+          "padding": 24,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "s3cHA",
+              "fill": "#2D9D5C",
+              "content": "配对成功!",
+              "fontFamily": "Inter",
+              "fontSize": 26,
+              "fontWeight": "700"
+            },
+            {
+              "type": "text",
+              "id": "hHuNh",
+              "fill": "#6B7280",
+              "content": "红色 · 连击 +1",
+              "fontFamily": "Inter",
+              "fontSize": 18,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "i3PbR",
+              "width": 80,
+              "height": 80,
+              "fill": "#C45C4A",
+              "cornerRadius": 40,
+              "justifyContent": "center",
+              "alignItems": "center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "RYV9g",
+      "x": 1185,
+      "y": 0,
+      "name": "04-通关页",
+      "width": 375,
+      "height": 812,
+      "fill": "#FAF7F2",
+      "layout": "vertical",
+      "gap": 20,
+      "padding": 24,
+      "justifyContent": "center",
+      "alignItems": "center",
+      "children": [
+        {
+          "type": "text",
+          "id": "DqaVk",
+          "fill": "#2D3142",
+          "content": "恭喜通关!",
+          "fontFamily": "Inter",
+          "fontSize": 32,
+          "fontWeight": "700"
+        },
+        {
+          "type": "frame",
+          "id": "E329RB",
+          "name": "stars",
+          "gap": 8,
+          "children": [
+            {
+              "type": "text",
+              "id": "OtfNP",
+              "fill": "#F2CC8F",
+              "content": "★ ★ ★",
+              "fontFamily": "Inter",
+              "fontSize": 36,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "XVik3",
+          "name": "card",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "cornerRadius": 16,
+          "layout": "vertical",
+          "gap": 12,
+          "padding": 20,
+          "children": [
+            {
+              "type": "text",
+              "id": "c6EMf",
+              "fill": "#2D3142",
+              "content": "本局步数: 24",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "VObz2",
+              "fill": "#6B7280",
+              "content": "最佳记录: 18 步",
+              "fontFamily": "Inter",
+              "fontSize": 18,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "FgmY7",
+              "fill": "#E07A5F",
+              "content": "最高连击: x5",
+              "fontFamily": "Inter",
+              "fontSize": 18,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "WhppG",
+          "name": "againBtn",
+          "width": "fill_container",
+          "height": 56,
+          "fill": "#E07A5F",
+          "cornerRadius": 16,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "F7SKDO",
+              "fill": "#FFFFFF",
+              "content": "再玩一局",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "600"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "zTkTw",
+          "name": "nextBtn",
+          "width": "fill_container",
+          "height": 52,
+          "fill": "#FFFFFF",
+          "cornerRadius": 16,
+          "stroke": {
+            "thickness": 2,
+            "fill": "#E07A5F"
+          },
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "fHKUs",
+              "fill": "#E07A5F",
+              "content": "下一关",
+              "fontFamily": "Inter",
+              "fontSize": 18,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "UqijJ",
+      "x": 1580,
+      "y": 0,
+      "name": "05-设置",
+      "width": 375,
+      "height": 812,
+      "fill": "#FAF7F2",
+      "layout": "vertical",
+      "gap": 16,
+      "padding": 24,
+      "children": [
+        {
+          "type": "text",
+          "id": "c76ox",
+          "fill": "#2D3142",
+          "content": "设置",
+          "fontFamily": "Inter",
+          "fontSize": 28,
+          "fontWeight": "700"
+        },
+        {
+          "type": "frame",
+          "id": "ol3HL",
+          "name": "grp1",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "cornerRadius": 16,
+          "layout": "vertical",
+          "gap": 8,
+          "padding": 16,
+          "children": [
+            {
+              "type": "text",
+              "id": "Y0UVL",
+              "fill": "#2D3142",
+              "content": "显示与无障碍",
+              "fontFamily": "Inter",
+              "fontSize": 18,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "gENvQ",
+              "name": "row1",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "QUXnb",
+                  "fill": "#2D3142",
+                  "content": "高对比模式",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "GALMl",
+                  "width": 52,
+                  "height": 32,
+                  "fill": "#E07A5F",
+                  "cornerRadius": 16
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "UlguN",
+              "name": "row2",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "dsfqc",
+                  "fill": "#2D3142",
+                  "content": "特大字号",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "R3n7pB",
+                  "width": 52,
+                  "height": 32,
+                  "fill": "#E8E4DE",
+                  "cornerRadius": 16
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "j1W1Q",
+              "name": "row3",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "h7P1g",
+                  "fill": "#2D3142",
+                  "content": "色弱纹样",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "EC3HJ",
+                  "width": 52,
+                  "height": 32,
+                  "fill": "#E07A5F",
+                  "cornerRadius": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "i0pLPh",
+          "name": "grp2",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "cornerRadius": 16,
+          "layout": "vertical",
+          "gap": 8,
+          "padding": 16,
+          "children": [
+            {
+              "type": "text",
+              "id": "Q5zrb",
+              "fill": "#2D3142",
+              "content": "声音",
+              "fontFamily": "Inter",
+              "fontSize": 18,
+              "fontWeight": "600"
+            },
+            {
+              "type": "frame",
+              "id": "gvoJW",
+              "name": "row4",
+              "width": "fill_container",
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "T6BuzD",
+                  "fill": "#2D3142",
+                  "content": "音效",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "frame",
+                  "id": "bmMhc",
+                  "width": 52,
+                  "height": 32,
+                  "fill": "#E07A5F",
+                  "cornerRadius": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "NLW5u",
+          "fill": "#9CA3AF",
+          "content": "老年大学 · 色彩记忆 v1.0",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        }
+      ]
+    }
+  ]
+}
