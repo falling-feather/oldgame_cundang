@@ -1,0 +1,426 @@
+{
+  "version": "2.11",
+  "children": [
+    {
+      "type": "frame",
+      "id": "e4mm43",
+      "x": 0,
+      "y": 0,
+      "name": "01-首页",
+      "width": 375,
+      "height": 812,
+      "fill": "#F5F3FF",
+      "layout": "vertical",
+      "gap": 14,
+      "padding": 20,
+      "children": [
+        {
+          "type": "text",
+          "id": "tualu",
+          "fill": "#3C2F5A",
+          "content": "真假信息小助手",
+          "fontFamily": "Inter",
+          "fontSize": 26,
+          "fontWeight": "700"
+        },
+        {
+          "type": "text",
+          "id": "zMGTP",
+          "fill": "#6B5B95",
+          "content": "帮王伯伯理性看待短视频资讯",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "a5iWK",
+          "name": "box",
+          "width": "fill_container",
+          "height": 120,
+          "fill": "#FFFFFF",
+          "cornerRadius": 14,
+          "layout": "vertical",
+          "padding": 16,
+          "children": [
+            {
+              "type": "text",
+              "id": "mjB5T",
+              "fill": "#9CA3AF",
+              "content": "粘贴可疑文案...",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "IvhWJ",
+          "name": "chkBtn",
+          "width": "fill_container",
+          "height": 52,
+          "fill": "#6C63FF",
+          "cornerRadius": 14,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "B7WLQp",
+              "fill": "#FFFFFF",
+              "content": "开始鉴别",
+              "fontFamily": "Inter",
+              "fontSize": 18,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "id": "cEnyc",
+          "fill": "#3C2F5A",
+          "content": "热门谣言",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "600"
+        },
+        {
+          "type": "frame",
+          "id": "uY6Sf",
+          "width": "fill_container",
+          "height": 56,
+          "fill": "#FFFFFF",
+          "cornerRadius": 12,
+          "padding": 16,
+          "alignItems": "center"
+        },
+        {
+          "type": "text",
+          "id": "l7BEx7",
+          "fill": "#6C63FF",
+          "content": "微课课堂",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "600"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "zzvYG",
+      "x": 395,
+      "y": 0,
+      "name": "02-鉴别结果",
+      "width": 375,
+      "height": 812,
+      "fill": "#F5F3FF",
+      "layout": "vertical",
+      "gap": 12,
+      "padding": 20,
+      "children": [
+        {
+          "type": "text",
+          "id": "QW8jq",
+          "fill": "#E76F51",
+          "content": "可信度 42分",
+          "fontFamily": "Inter",
+          "fontSize": 28,
+          "fontWeight": "700"
+        },
+        {
+          "type": "text",
+          "id": "N6qtYI",
+          "fill": "#6B5B95",
+          "content": "谨慎转发，建议核实",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "yyNCI",
+          "width": "fill_container",
+          "height": 8,
+          "fill": "#E76F51",
+          "cornerRadius": 4
+        },
+        {
+          "type": "text",
+          "id": "nw5Dr",
+          "fill": "#3C2F5A",
+          "content": "七维鉴别",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "600"
+        },
+        {
+          "type": "frame",
+          "id": "h17oM5",
+          "width": "fill_container",
+          "height": "fit_content(0)",
+          "fill": "#FFFFFF",
+          "cornerRadius": 12,
+          "layout": "vertical",
+          "gap": 8,
+          "padding": 12
+        },
+        {
+          "type": "text",
+          "id": "D31v24",
+          "fill": "#374151",
+          "content": "来源不明 - 扣分",
+          "fontFamily": "Inter",
+          "fontSize": 14,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "V253s3",
+          "fill": "#9CA3AF",
+          "content": "免责声明: 非执法鉴定",
+          "fontFamily": "Inter",
+          "fontSize": 12,
+          "fontWeight": "normal"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "fVjmm",
+      "x": 790,
+      "y": 0,
+      "name": "03-来源追查",
+      "width": 375,
+      "height": 812,
+      "fill": "#F5F3FF",
+      "layout": "vertical",
+      "gap": 12,
+      "padding": 20,
+      "children": [
+        {
+          "type": "text",
+          "id": "mDNfV",
+          "fill": "#3C2F5A",
+          "content": "来源追查",
+          "fontFamily": "Inter",
+          "fontSize": 24,
+          "fontWeight": "700"
+        },
+        {
+          "type": "text",
+          "id": "xv3y6",
+          "fill": "#374151",
+          "content": "1. 找首发账号",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "JS9PS",
+          "fill": "#374151",
+          "content": "2. 查域名备案",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "mCokk",
+          "fill": "#374151",
+          "content": "3. 对照官方通报",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "V8cLWA",
+          "name": "copyBtn",
+          "width": "fill_container",
+          "height": 52,
+          "fill": "#6C63FF",
+          "cornerRadius": 14,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "XdmEX",
+              "fill": "#FFFFFF",
+              "content": "复制核实话术",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "wkbrl",
+      "x": 1185,
+      "y": 0,
+      "name": "04-谣言详情",
+      "width": 375,
+      "height": 812,
+      "fill": "#F5F3FF",
+      "layout": "vertical",
+      "gap": 12,
+      "padding": 20,
+      "children": [
+        {
+          "type": "text",
+          "id": "nFbSP",
+          "fill": "#3C2F5A",
+          "content": "谣言详情",
+          "fontFamily": "Inter",
+          "fontSize": 24,
+          "fontWeight": "700"
+        },
+        {
+          "type": "frame",
+          "id": "l4y8s",
+          "width": "fill_container",
+          "height": "fit_content(0)",
+          "fill": "#FFFFFF",
+          "cornerRadius": 14,
+          "layout": "vertical",
+          "gap": 8,
+          "padding": 16
+        },
+        {
+          "type": "text",
+          "id": "Q8RIdT",
+          "fill": "#1F2937",
+          "content": "喝醋软化血管? 假的",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "600"
+        },
+        {
+          "type": "text",
+          "id": "DdvTP",
+          "fill": "#52796F",
+          "textGrowth": "fixed-width",
+          "width": "fill_container",
+          "content": "官方辟谣: 无科学依据",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "AkeJH",
+      "x": 1580,
+      "y": 0,
+      "name": "05-微课",
+      "width": 375,
+      "height": 812,
+      "fill": "#F5F3FF",
+      "layout": "vertical",
+      "gap": 12,
+      "padding": 20,
+      "children": [
+        {
+          "type": "text",
+          "id": "JupIZ",
+          "fill": "#3C2F5A",
+          "content": "鉴别微课",
+          "fontFamily": "Inter",
+          "fontSize": 24,
+          "fontWeight": "700"
+        },
+        {
+          "type": "frame",
+          "id": "FqAW7",
+          "name": "card",
+          "width": "fill_container",
+          "height": 200,
+          "fill": "#FFFFFF",
+          "cornerRadius": 16,
+          "layout": "vertical",
+          "gap": 8,
+          "padding": 20,
+          "children": [
+            {
+              "type": "text",
+              "id": "PfQNE",
+              "fill": "#3C2F5A",
+              "content": "如何识别恐吓标题",
+              "fontFamily": "Inter",
+              "fontSize": 20,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "naXSg",
+              "fill": "#6B5B95",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "看到必转、不看后悔等话术要警惕",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "c2G7P",
+      "x": 1975,
+      "y": 0,
+      "name": "06-设置",
+      "width": 375,
+      "height": 812,
+      "fill": "#F5F3FF",
+      "layout": "vertical",
+      "gap": 12,
+      "padding": 20,
+      "children": [
+        {
+          "type": "text",
+          "id": "xHGZa",
+          "fill": "#3C2F5A",
+          "content": "设置",
+          "fontFamily": "Inter",
+          "fontSize": 28,
+          "fontWeight": "700"
+        },
+        {
+          "type": "text",
+          "id": "kLk2F",
+          "fill": "#374151",
+          "content": "联网搜索 API (可选)",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "kwHNR",
+          "width": "fill_container",
+          "height": 48,
+          "fill": "#FFFFFF",
+          "cornerRadius": 10,
+          "padding": 12
+        },
+        {
+          "type": "text",
+          "id": "wsUU5",
+          "fill": "#374151",
+          "content": "特大字号",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        }
+      ]
+    }
+  ]
+}
