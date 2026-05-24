@@ -1,0 +1,58 @@
+{
+  "homeLead": "王师傅的小院关了三年门。今天请您来，把廊下、池边、灶间那些颜色认回来——认对了，他的记事本才能翻到新一页。",
+  "homeRules": ["先看清「今日要认」的几样东西", "配对成功记一笔，凑满能写成小节", "园露攒够了，可照影同花色"],
+  "chapters": [
+    {
+      "chapter": 1,
+      "sceneTitle": "廊下早茶",
+      "npc": "王师傅",
+      "npcHint": "先认东西，再记位置。茶桌这几样，我每天摸得到。",
+      "journalTitle": "四月十八 · 廊下",
+      "modifier": "watchlist",
+      "watchlistCount": 3
+    },
+    {
+      "chapter": 2,
+      "sceneTitle": "花影井台",
+      "npc": "李奶奶",
+      "npcHint": "深浅红最容易看花眼。您盯牢杯沿和花瓣，别急着点。",
+      "journalTitle": "四月二十 · 井台",
+      "modifier": "echo",
+      "watchlistCount": 3
+    },
+    {
+      "chapter": 3,
+      "sceneTitle": "午后凉亭",
+      "npc": "王师傅",
+      "npcHint": "牌多了，连对三把，池水会帮您照一照同色的边。",
+      "journalTitle": "五月初二 · 凉亭",
+      "modifier": "ripple",
+      "watchlistCount": 4
+    },
+    {
+      "chapter": 4,
+      "sceneTitle": "暮色穿堂",
+      "npc": "李奶奶",
+      "npcHint": "坛子、石板、竹帘……十样齐活，慢些稳些。",
+      "journalTitle": "五月初九 · 穿堂",
+      "modifier": "watchlist",
+      "watchlistCount": 4
+    },
+    {
+      "chapter": 5,
+      "sceneTitle": "温习回廊",
+      "npc": "王师傅",
+      "npcHint": "前几回记不住的，今儿再认一遍，不赶时间。",
+      "journalTitle": "五月十二 · 回廊",
+      "modifier": "review",
+      "watchlistCount": 0
+    }
+  ],
+  "npcFinish": [
+    "好，茶桌这页写上了。明儿咱去井台，李奶奶等着呢。",
+    "深浅您分得清，我放心啦。",
+    "凉亭这局打得漂亮，池水都跟着亮了一下。",
+    "穿堂十样全齐，记事本又厚了一指。",
+    "回廊温过一遍，心里踏实就多一分。"
+  ]
+}

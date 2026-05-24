@@ -1,0 +1,20 @@
+[
+  { "id": "cup-red", "hex": "#a8483f", "label": "红", "glyph": "teacup", "objectName": "朱漆茶杯", "scene": "廊下茶桌", "pattern": "circle", "memory": "王师傅每天第一口就喝这杯，壶嘴还烫着手", "tip": "认准杯沿那圈深红，别和桃花瓣搅了", "fragment": "茶桌边两只朱漆杯，一只缺了口。" },
+  { "id": "sun-yellow", "hex": "#c49a28", "label": "黄", "glyph": "sunflower", "objectName": "向日葵", "scene": "南墙花池", "pattern": "triangle", "memory": "李奶奶说朝南那盆开得最晚，花心像蛋黄", "tip": "黄花瓣宽，别当成晾衣绳上的浅黄布", "fragment": "南墙向日葵齐刷刷抬头，像一排小太阳。" },
+  { "id": "sky-blue", "hex": "#3a6589", "label": "蓝", "glyph": "cloud", "objectName": "晾蓝布", "scene": "竹竿晾衣", "pattern": "stripe", "memory": "风大时这块布拍得最响，角上别着木夹", "tip": "天蓝偏灰，比鱼池水浅一号", "fragment": "竹竿上挂着三块蓝布，中间那块最旧。" },
+  { "id": "leaf-green", "hex": "#467a56", "label": "绿", "glyph": "leaf", "objectName": "薄荷盆", "scene": "石阶旁", "pattern": "diamond", "memory": "搓一把满手凉气，猫总爱趴盆边", "tip": "叶脉细、颜色嫩，别和老竹叶混在一起", "fragment": "石阶旁薄荷冒新芽，猫爪印还留在泥上。" },
+  { "id": "orange-fruit", "hex": "#b56d22", "label": "橙", "glyph": "orange", "objectName": "竹篮柑橘", "scene": "门房案几", "pattern": "cross", "memory": "来客挑大的，皮厚，掰开溅一手汁", "tip": "橙色沉，比桃花浅红亮得多", "fragment": "门房竹篮里堆着柑橘，皮上还带着细霜。" },
+  { "id": "grape-purple", "hex": "#6a4f94", "label": "紫", "glyph": "grape", "objectName": "紫藤篓", "scene": "藤架下", "pattern": "dot", "memory": "熟透会滴汁，石板染了一小块紫", "tip": "紫得发暗，不是傍晚天空那种蓝紫", "fragment": "藤架下葡萄篓半满，石板上有紫渍。" },
+  { "id": "tea-red-light", "hex": "#cf6f66", "label": "浅红", "glyph": "blossom", "objectName": "桃花瓣", "scene": "井台边", "pattern": "circle", "memory": "清明前落一地，扫起来像粉红雪", "tip": "浅、透，比茶杯红淡一圈", "fragment": "井台边桃花落满笤帚，浅红一层。" },
+  { "id": "tea-red-dark", "hex": "#7f322e", "label": "深红", "glyph": "blossom-dark", "objectName": "红枣干", "scene": "灶间瓷罐", "pattern": "circle", "memory": "熬粥放三颗，罐口总沾着糖霜", "tip": "深、暗，别当成桃花瓣", "fragment": "灶间瓷罐里红枣压紧，深红发亮。" },
+  { "id": "sky-blue-light", "hex": "#5f8eb8", "label": "浅蓝", "glyph": "droplet", "objectName": "浅蓝围裙", "scene": "厨房挂钩", "pattern": "stripe", "memory": "李奶奶揉面必穿，胸前溅过面粉", "tip": "浅蓝偏亮，像新浆洗过的", "fragment": "厨房挂钩上浅蓝围裙，袖口磨白了。" },
+  { "id": "sky-blue-dark", "hex": "#1f4a6e", "label": "深蓝", "glyph": "wave", "objectName": "鱼池水", "scene": "后院池", "pattern": "stripe", "memory": "王师傅喂鱼要喊两嗓子鱼才聚拢", "tip": "深蓝发暗，风一吹有细浪纹", "fragment": "后院鱼池深得发蓝，鲤鱼尾扫起涟漪。" },
+  { "id": "grass-green-light", "hex": "#6d9a5e", "label": "浅绿", "glyph": "sprout", "objectName": "豆芽筐", "scene": "灶间竹匾", "pattern": "diamond", "memory": "每天要挑两遍，坏根黏成一小团", "tip": "浅绿嫩，带黄头，别和薄荷搞混", "fragment": "灶间竹匾豆芽挤得满，浅绿带黄。" },
+  { "id": "grass-green-dark", "hex": "#2f5c3f", "label": "深绿", "glyph": "pine", "objectName": "老竹叶", "scene": "东墙根", "pattern": "diamond", "memory": "雨后味最重，扫起来沙沙响", "tip": "深绿沉，叶宽，别当成豆芽", "fragment": "东墙根老竹叶堆成垄，深绿发暗。" },
+  { "id": "pond-cyan", "hex": "#357f85", "label": "青", "glyph": "fish", "objectName": "青瓷盘", "scene": "凉亭桌", "pattern": "stripe", "memory": "装冰镇酸梅汤，外壁凝水珠", "tip": "青色凉，比鱼池水偏绿", "fragment": "凉亭青瓷盘凝着水珠，酸梅汤刚端来。" },
+  { "id": "rose-pink", "hex": "#b05a72", "label": "粉", "glyph": "tulip", "objectName": "月季盆", "scene": "砖砌花台", "pattern": "dot", "memory": "刺多，浇水得戴厚手套", "tip": "粉色柔，别和桃花浅红靠色", "fragment": "砖砌花台月季开了三两朵，粉得扎眼。" },
+  { "id": "pot-brown", "hex": "#7a5c3e", "label": "棕", "glyph": "jar", "objectName": "腌菜坛", "scene": "檐下阴处", "pattern": "cross", "memory": "开坛先闻酸味，坛口用布扎死", "tip": "棕褐带泥，不是石板灰", "fragment": "檐下腌菜坛布绳打结，棕坛渗着盐霜。" },
+  { "id": "stone-gray", "hex": "#5f676c", "label": "灰", "glyph": "stone", "objectName": "青石板", "scene": "穿堂路", "pattern": "dot", "memory": "雨天最滑，中间那块缺了一角", "tip": "灰色平，无花纹，别当成陶坛", "fragment": "穿堂青石板缺一角，灰里嵌着苔。" },
+  { "id": "bamboo-teal", "hex": "#2a6b66", "label": "墨绿", "glyph": "bamboo", "objectName": "竹帘", "scene": "凉亭口", "pattern": "diamond", "memory": "放下来风就小一半，竹节处磨得发亮", "tip": "墨绿偏青，一道道竖纹", "fragment": "凉亭竹帘半放，墨绿竹节磨亮。" },
+  { "id": "night-navy", "hex": "#243d5c", "label": "藏蓝", "glyph": "moon", "objectName": "夜风铃", "scene": "檐角", "pattern": "stripe", "memory": "入夜才响，铜片撞在一起很轻", "tip": "藏蓝近黑，只在灯下反一点光", "fragment": "檐角夜风铃藏蓝，入夜才轻轻响。" }
+]
