@@ -1,0 +1,405 @@
+@import 'tailwindcss';
+
+:root {
+  --primary: #2f7d67;
+  --primary-dark: #205c4b;
+  --surface: #f3f0e7;
+  --text: #24342f;
+  --text-muted: #66746e;
+  --card: #ffffff;
+  --line: #ddd5c7;
+  --warn: #fff0cf;
+  --warn-text: #7a4e00;
+  --ok: #d9f0e5;
+  --danger: #c35445;
+}
+
+[data-large-text='true'] {
+  font-size: 118%;
+}
+
+html,
+body,
+#root {
+  min-height: 100dvh;
+  min-height: -webkit-fill-available;
+}
+
+body {
+  margin: 0;
+  font-family: 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+  background: var(--surface);
+  color: var(--text);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.app-shell {
+  max-width: 430px;
+  margin: 0 auto;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.72), rgba(255, 255, 255, 0)),
+    var(--surface);
+}
+
+.app-shell > .flex.flex-1 {
+  animation: page-rise 0.52s ease both;
+  padding-bottom: calc(5.25rem + env(safe-area-inset-bottom));
+}
+
+.home-title-lockup {
+  display: flex;
+  align-items: flex-start;
+  min-width: 0;
+  gap: 0.75rem;
+}
+
+.home-title-lockup > div {
+  min-width: 0;
+}
+
+.home-app-icon {
+  width: 3rem;
+  height: 3rem;
+  flex: 0 0 auto;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 10px 20px rgba(44, 61, 52, 0.14);
+}
+
+.panel {
+  border: 1px solid rgba(60, 50, 35, 0.12);
+  border-radius: 14px;
+  background: var(--card);
+  box-shadow: 0 10px 24px rgba(44, 61, 52, 0.08);
+  transition:
+    transform 0.24s ease,
+    box-shadow 0.24s ease;
+}
+
+.med-hero {
+  border: 1px solid rgba(47, 125, 103, 0.16);
+  border-radius: 8px 8px 18px 18px;
+  background: #fffdf8;
+  box-shadow: 0 14px 30px rgba(44, 61, 52, 0.1);
+}
+
+.med-hero > img {
+  display: block;
+  aspect-ratio: 7 / 4;
+  height: auto;
+  animation: hero-breathe 8s ease-in-out infinite alternate;
+  transform-origin: center;
+}
+
+.home-action {
+  min-height: 104px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  border-radius: 8px;
+  padding: 12px;
+  text-align: center;
+  text-decoration: none;
+  transition:
+    transform 0.22s ease,
+    box-shadow 0.22s ease,
+    border-color 0.22s ease;
+}
+
+.home-action-primary {
+  background: var(--primary);
+  color: #fff;
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+
+.home-action-outline {
+  border: 2px solid var(--primary);
+  background: #fff;
+  color: var(--primary);
+  font-size: 1.125rem;
+}
+
+.home-action-paper {
+  border-left: 5px solid var(--primary);
+  background: #fffdf8;
+  color: var(--text);
+  box-shadow: 0 8px 18px rgba(44, 61, 52, 0.07);
+  font-size: 1.1rem;
+  font-weight: 650;
+}
+
+button,
+a,
+input,
+textarea {
+  font: inherit;
+}
+
+button,
+a {
+  touch-action: manipulation;
+}
+
+button,
+a,
+.ambient-music-button {
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease,
+    background-color 0.2s ease;
+}
+
+button:active,
+a:active,
+.ambient-music-button:active {
+  transform: translateY(1px) scale(0.985);
+}
+
+.panel [style*='width'] {
+  transition: width 0.58s ease;
+}
+
+.medicine-rhythm-step {
+  position: relative;
+  min-height: 94px;
+  overflow: hidden;
+  border: 1px solid rgba(47, 125, 103, 0.16);
+  border-radius: 10px;
+  background: #fffdf8;
+  padding: 0.65rem 0.5rem;
+  text-align: center;
+}
+
+.medicine-rhythm-step span,
+.medicine-rhythm-step strong {
+  position: relative;
+  z-index: 1;
+  display: block;
+}
+
+.medicine-rhythm-step span {
+  color: var(--text-muted);
+  font-size: 0.86rem;
+}
+
+.medicine-rhythm-step strong {
+  margin-top: 0.25rem;
+  color: var(--primary);
+  font-size: 1.05rem;
+}
+
+.medicine-rhythm-step i {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  display: block;
+  background: linear-gradient(180deg, rgba(47, 125, 103, 0.08), rgba(47, 125, 103, 0.22));
+  transition: height 0.5s ease;
+}
+
+.medicine-rhythm-layout {
+  display: grid;
+  gap: 1rem;
+}
+
+.medicine-visual-card {
+  overflow: hidden;
+  border: 1px solid rgba(47, 125, 103, 0.12);
+  border-radius: 8px;
+  background: #eef6f2;
+}
+
+.medicine-flow-visual {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+}
+
+@keyframes page-rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes hero-breathe {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.025);
+  }
+}
+
+@keyframes bar-dance {
+  0%,
+  100% {
+    transform: scaleY(0.45);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+.ambient-music-button {
+  position: fixed;
+  right: max(1rem, calc((100vw - 430px) / 2 + 1rem));
+  bottom: calc(1rem + env(safe-area-inset-bottom));
+  z-index: 70;
+  display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  gap: 0.45rem;
+  border: 1px solid rgba(47, 125, 103, 0.22);
+  border-radius: 999px;
+  background: rgba(255, 253, 248, 0.92);
+  padding: 0 0.85rem;
+  color: var(--primary);
+  font-size: 0.86rem;
+  font-weight: 700;
+  box-shadow: 0 10px 24px rgba(44, 61, 52, 0.13);
+  backdrop-filter: blur(8px);
+}
+
+.ambient-music-button.is-playing {
+  background: var(--primary);
+  color: #fff;
+}
+
+.ambient-bars {
+  display: inline-flex;
+  height: 16px;
+  align-items: end;
+  gap: 2px;
+}
+
+.ambient-bars i {
+  display: block;
+  width: 3px;
+  height: 14px;
+  border-radius: 999px;
+  background: currentColor;
+  opacity: 0.78;
+  transform-origin: bottom;
+}
+
+.ambient-music-button.is-playing .ambient-bars i {
+  animation: bar-dance 0.9s ease-in-out infinite;
+}
+
+.ambient-music-button.is-playing .ambient-bars i:nth-child(2) {
+  animation-delay: 0.14s;
+}
+
+.ambient-music-button.is-playing .ambient-bars i:nth-child(3) {
+  animation-delay: 0.28s;
+}
+
+@media (max-width: 767px) {
+  .ambient-music-button {
+    width: 46px;
+    min-width: 46px;
+    justify-content: center;
+    padding: 0;
+  }
+
+  .ambient-music-button > span:last-child {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
+@media (min-width: 480px) and (max-width: 767px) {
+  .ambient-music-button {
+    right: max(0.75rem, calc((100vw - 430px) / 2 - 3.4rem));
+  }
+}
+
+@media (min-width: 900px) {
+  body {
+    background: linear-gradient(90deg, #e7eee9 0%, var(--surface) 46%, #fff8eb 100%);
+  }
+
+  .app-shell {
+    max-width: 1040px;
+    border-left: 1px solid rgba(47, 125, 103, 0.1);
+    border-right: 1px solid rgba(47, 125, 103, 0.1);
+  }
+
+  .app-shell > .flex.flex-1 {
+    gap: 1.25rem;
+    padding: 2rem;
+  }
+
+  .home-title-lockup {
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .home-app-icon {
+    width: 3.5rem;
+    height: 3.5rem;
+  }
+
+  .med-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.08fr) minmax(320px, 0.92fr);
+    align-items: stretch;
+  }
+
+  .med-hero > img {
+    height: 22rem;
+    min-height: 22rem;
+    object-position: center;
+  }
+
+  .med-hero > div {
+    align-self: center;
+    padding: 2rem;
+  }
+
+  .medicine-rhythm-layout {
+    grid-template-columns: minmax(0, 0.86fr) minmax(340px, 1.14fr);
+    align-items: center;
+  }
+
+  .home-actions-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .panel:hover,
+  .home-action:hover,
+  .ambient-music-button:hover {
+    transform: translateY(-2px);
+  }
+
+  .ambient-music-button {
+    right: max(1.25rem, calc((100vw - 1040px) / 2 + 1.25rem));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

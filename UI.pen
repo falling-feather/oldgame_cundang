@@ -1,0 +1,829 @@
+{
+  "version": "2.11",
+  "children": [
+    {
+      "type": "frame",
+      "id": "B4SmW4",
+      "x": 0,
+      "y": 0,
+      "name": "01-首页",
+      "width": 375,
+      "height": 812,
+      "fill": "#F0F7F5",
+      "layout": "vertical",
+      "gap": 16,
+      "padding": 20,
+      "children": [
+        {
+          "type": "text",
+          "id": "OsbrM",
+          "fill": "#1B4332",
+          "content": "药箱管家",
+          "fontFamily": "Inter",
+          "fontSize": 28,
+          "fontWeight": "700"
+        },
+        {
+          "type": "text",
+          "id": "ksAqD",
+          "fill": "#52796F",
+          "content": "李阿姨的用药小帮手",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "I6GpL",
+          "name": "ring",
+          "width": "fill_container",
+          "height": 160,
+          "fill": "#FFFFFF",
+          "cornerRadius": 20,
+          "layout": "vertical",
+          "gap": 8,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "dOHSu",
+              "fill": "#2D6A4F",
+              "content": "今日用药",
+              "fontFamily": "Inter",
+              "fontSize": 18,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "aMl9v",
+              "fill": "#2A9D8F",
+              "content": "已完成 4 / 6",
+              "fontFamily": "Inter",
+              "fontSize": 32,
+              "fontWeight": "700"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "ZucCy",
+          "name": "grid",
+          "width": "fill_container",
+          "gap": 12,
+          "children": [
+            {
+              "type": "frame",
+              "id": "PYDzJ",
+              "name": "btn1",
+              "width": "fill_container",
+              "height": 100,
+              "fill": "#2A9D8F",
+              "cornerRadius": 16,
+              "layout": "vertical",
+              "gap": 4,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "O1l5V",
+                  "fill": "#FFFFFF",
+                  "content": "今日看板",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "T38j5q",
+              "name": "btn2",
+              "width": "fill_container",
+              "height": 100,
+              "fill": "#FFFFFF",
+              "cornerRadius": 16,
+              "stroke": {
+                "thickness": 2,
+                "fill": "#2A9D8F"
+              },
+              "layout": "vertical",
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "kwlxU",
+                  "fill": "#2A9D8F",
+                  "content": "录入药品",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Tffay",
+          "name": "row2",
+          "width": "fill_container",
+          "gap": 12,
+          "children": [
+            {
+              "type": "frame",
+              "id": "DbQPk",
+              "name": "btn3",
+              "width": "fill_container",
+              "height": 80,
+              "fill": "#FFFFFF",
+              "cornerRadius": 14,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "dvMkX",
+                  "fill": "#2D6A4F",
+                  "content": "袋药核对",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "JpKSi",
+              "name": "btn4",
+              "width": "fill_container",
+              "height": 80,
+              "fill": "#FFFFFF",
+              "cornerRadius": 14,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "r09ys",
+                  "fill": "#2D6A4F",
+                  "content": "就诊记录",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "R2Jlu",
+      "x": 395,
+      "y": 0,
+      "name": "02-录入向导",
+      "width": 375,
+      "height": 812,
+      "fill": "#F0F7F5",
+      "layout": "vertical",
+      "gap": 16,
+      "padding": 20,
+      "children": [
+        {
+          "type": "text",
+          "id": "x36QfO",
+          "fill": "#1B4332",
+          "content": "录入药品 1/4",
+          "fontFamily": "Inter",
+          "fontSize": 22,
+          "fontWeight": "700"
+        },
+        {
+          "type": "text",
+          "id": "P164jj",
+          "fill": "#52796F",
+          "content": "药名是什么?",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "izdQb",
+          "name": "inp",
+          "width": "fill_container",
+          "height": 56,
+          "fill": "#FFFFFF",
+          "cornerRadius": 12,
+          "stroke": {
+            "thickness": 1,
+            "fill": "#B7E4C7"
+          },
+          "padding": 16,
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "AyF7T",
+              "fill": "#95A5A6",
+              "content": "例如: 阿司匹林肠溶片",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "qx0N6",
+          "name": "photo",
+          "width": "fill_container",
+          "height": 120,
+          "fill": "#E8F5F1",
+          "cornerRadius": 12,
+          "layout": "vertical",
+          "gap": 8,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "loFcG",
+              "fill": "#2A9D8F",
+              "content": "拍照药盒/处方",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "GVZa2",
+          "name": "nav",
+          "width": "fill_container",
+          "gap": 12,
+          "children": [
+            {
+              "type": "frame",
+              "id": "gUYYm",
+              "width": "fill_container",
+              "height": 52,
+              "fill": "#FFFFFF",
+              "cornerRadius": 14,
+              "justifyContent": "center",
+              "alignItems": "center"
+            },
+            {
+              "type": "frame",
+              "id": "fEZAb",
+              "width": "fill_container",
+              "height": 52,
+              "fill": "#2A9D8F",
+              "cornerRadius": 14,
+              "justifyContent": "center",
+              "alignItems": "center"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "G8Mdxu",
+      "x": 790,
+      "y": 0,
+      "name": "03-药品详情",
+      "width": 375,
+      "height": 812,
+      "fill": "#F0F7F5",
+      "layout": "vertical",
+      "gap": 12,
+      "padding": 20,
+      "children": [
+        {
+          "type": "frame",
+          "id": "Fb2ic",
+          "name": "img",
+          "width": "fill_container",
+          "height": 140,
+          "fill": "#D8F3DC",
+          "cornerRadius": 16
+        },
+        {
+          "type": "text",
+          "id": "KyG2b",
+          "fill": "#1B4332",
+          "content": "阿司匹林肠溶片",
+          "fontFamily": "Inter",
+          "fontSize": 24,
+          "fontWeight": "700"
+        },
+        {
+          "type": "text",
+          "id": "RLwLL",
+          "fill": "#2D6A4F",
+          "content": "每次1片 · 每日1次 · 饭后",
+          "fontFamily": "Inter",
+          "fontSize": 18,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "u2VRG",
+          "name": "box",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "cornerRadius": 14,
+          "layout": "vertical",
+          "gap": 8,
+          "padding": 16,
+          "children": [
+            {
+              "type": "text",
+              "id": "snWWP",
+              "fill": "#52796F",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "主治: 预防心脑血管疾病",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "text",
+              "id": "HVlUa",
+              "fill": "#52796F",
+              "content": "疗程: 长期服用",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Hanrt",
+          "name": "readBtn",
+          "width": "fill_container",
+          "height": 52,
+          "fill": "#2A9D8F",
+          "cornerRadius": 14,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "Sn03K",
+              "fill": "#FFFFFF",
+              "content": "朗读用药说明",
+              "fontFamily": "Inter",
+              "fontSize": 18,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "mx0m0",
+      "x": 1185,
+      "y": 0,
+      "name": "04-今日看板",
+      "width": 375,
+      "height": 812,
+      "fill": "#F0F7F5",
+      "layout": "vertical",
+      "gap": 12,
+      "padding": 16,
+      "children": [
+        {
+          "type": "text",
+          "id": "joKWR",
+          "fill": "#1B4332",
+          "content": "今日用药",
+          "fontFamily": "Inter",
+          "fontSize": 24,
+          "fontWeight": "700"
+        },
+        {
+          "type": "frame",
+          "id": "tIZLX",
+          "name": "tabs",
+          "width": "fill_container",
+          "gap": 8,
+          "children": [
+            {
+              "type": "frame",
+              "id": "JIORV",
+              "width": "fill_container",
+              "height": 40,
+              "fill": "#2A9D8F",
+              "cornerRadius": 10,
+              "justifyContent": "center",
+              "alignItems": "center"
+            },
+            {
+              "type": "text",
+              "id": "oN7kG",
+              "fill": "#FFFFFF",
+              "content": "早",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "oemyq",
+              "width": "fill_container",
+              "height": 40,
+              "fill": "#FFFFFF",
+              "cornerRadius": 10,
+              "justifyContent": "center",
+              "alignItems": "center"
+            },
+            {
+              "type": "text",
+              "id": "jkdy5",
+              "fill": "#52796F",
+              "content": "中",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "FZlWP",
+          "name": "list",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 10,
+          "children": [
+            {
+              "type": "frame",
+              "id": "ZwUq8",
+              "name": "item1",
+              "width": "fill_container",
+              "height": 72,
+              "fill": "#FFFFFF",
+              "cornerRadius": 14,
+              "gap": 12,
+              "padding": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "JqXhG",
+                  "width": 28,
+                  "height": 28,
+                  "fill": "#2A9D8F",
+                  "cornerRadius": 6
+                },
+                {
+                  "type": "text",
+                  "id": "sR39I",
+                  "fill": "#1B4332",
+                  "content": "阿司匹林 · 饭后",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "rAMqy",
+              "name": "item2",
+              "width": "fill_container",
+              "height": 72,
+              "fill": "#FFFFFF",
+              "cornerRadius": 14,
+              "gap": 12,
+              "padding": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "k5Z1VB",
+                  "width": 28,
+                  "height": 28,
+                  "cornerRadius": 6,
+                  "stroke": {
+                    "thickness": 2,
+                    "fill": "#B7E4C7"
+                  }
+                },
+                {
+                  "type": "text",
+                  "id": "n0PGlq",
+                  "fill": "#1B4332",
+                  "content": "二甲双胍 · 饭前",
+                  "fontFamily": "Inter",
+                  "fontSize": 16,
+                  "fontWeight": "normal"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "cIyKt",
+      "x": 1580,
+      "y": 0,
+      "name": "05-袋药核对",
+      "width": 375,
+      "height": 812,
+      "fill": "#F0F7F5",
+      "layout": "vertical",
+      "gap": 12,
+      "padding": 16,
+      "children": [
+        {
+          "type": "text",
+          "id": "ShGOz",
+          "fill": "#1B4332",
+          "content": "袋药核对",
+          "fontFamily": "Inter",
+          "fontSize": 24,
+          "fontWeight": "700"
+        },
+        {
+          "type": "text",
+          "id": "I5GkSu",
+          "fill": "#52796F",
+          "content": "市第一医院 · 5月10日",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "wcznr",
+          "width": "fill_container",
+          "height": 44,
+          "fill": "#2A9D8F",
+          "cornerRadius": 12,
+          "justifyContent": "center",
+          "alignItems": "center"
+        },
+        {
+          "type": "text",
+          "id": "Lvg7m",
+          "fill": "#FFFFFF",
+          "content": "全部打勾",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "w86CqA",
+          "name": "chk",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 8,
+          "children": [
+            {
+              "type": "frame",
+              "id": "yEQuI",
+              "width": "fill_container",
+              "height": 64,
+              "fill": "#D8F3DC",
+              "cornerRadius": 12,
+              "gap": 12,
+              "padding": 16,
+              "alignItems": "center"
+            },
+            {
+              "type": "text",
+              "id": "a4xNB",
+              "fill": "#1B4332",
+              "content": "阿司匹林肠溶片",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            },
+            {
+              "type": "frame",
+              "id": "f7rDk",
+              "width": "fill_container",
+              "height": 64,
+              "fill": "#FFF3CD",
+              "cornerRadius": 12,
+              "padding": 16,
+              "alignItems": "center"
+            },
+            {
+              "type": "text",
+              "id": "uzasU",
+              "fill": "#856404",
+              "content": "漏核对: 二甲双胍",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "cJG7A",
+      "x": 1975,
+      "y": 0,
+      "name": "06-就诊批次",
+      "width": 375,
+      "height": 812,
+      "fill": "#F0F7F5",
+      "layout": "vertical",
+      "gap": 12,
+      "padding": 16,
+      "children": [
+        {
+          "type": "text",
+          "id": "B4kK06",
+          "fill": "#1B4332",
+          "content": "就诊记录",
+          "fontFamily": "Inter",
+          "fontSize": 24,
+          "fontWeight": "700"
+        },
+        {
+          "type": "frame",
+          "id": "d42R9b",
+          "name": "v1",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "cornerRadius": 14,
+          "layout": "vertical",
+          "gap": 6,
+          "padding": 16,
+          "children": [
+            {
+              "type": "text",
+              "id": "X8vMj",
+              "fill": "#1B4332",
+              "content": "2026-05-10 · 市第一医院",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "HiLOi",
+              "fill": "#52796F",
+              "content": "6种药品",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "kahol",
+          "name": "v2",
+          "width": "fill_container",
+          "fill": "#FFFFFF",
+          "cornerRadius": 14,
+          "layout": "vertical",
+          "gap": 6,
+          "padding": 16,
+          "children": [
+            {
+              "type": "text",
+              "id": "uHBQz",
+              "fill": "#1B4332",
+              "textGrowth": "fixed-width",
+              "width": "fill_container",
+              "content": "2026-04-02 · 社区卫生服务中心",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "600"
+            },
+            {
+              "type": "text",
+              "id": "MBmAI",
+              "fill": "#52796F",
+              "content": "4种药品",
+              "fontFamily": "Inter",
+              "fontSize": 14,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "frame",
+      "id": "ThPwc",
+      "x": 2370,
+      "y": 0,
+      "name": "07-设置",
+      "width": 375,
+      "height": 812,
+      "fill": "#F0F7F5",
+      "layout": "vertical",
+      "gap": 16,
+      "padding": 20,
+      "children": [
+        {
+          "type": "text",
+          "id": "UutwP",
+          "fill": "#1B4332",
+          "content": "设置",
+          "fontFamily": "Inter",
+          "fontSize": 28,
+          "fontWeight": "700"
+        },
+        {
+          "type": "frame",
+          "id": "cxS2X",
+          "width": "fill_container",
+          "height": "fit_content(0)",
+          "fill": "#FFFFFF",
+          "cornerRadius": 14,
+          "layout": "vertical",
+          "gap": 12,
+          "padding": 16
+        },
+        {
+          "type": "text",
+          "id": "pgEBf",
+          "fill": "#1B4332",
+          "content": "特大字号",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "text",
+          "id": "Tgh7r",
+          "fill": "#1B4332",
+          "content": "朗读语速: 慢",
+          "fontFamily": "Inter",
+          "fontSize": 16,
+          "fontWeight": "normal"
+        },
+        {
+          "type": "frame",
+          "id": "QblI0",
+          "name": "exp",
+          "width": "fill_container",
+          "height": 52,
+          "fill": "#2A9D8F",
+          "cornerRadius": 14,
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "vrW0C",
+              "fill": "#FFFFFF",
+              "content": "导出用药摘要",
+              "fontFamily": "Inter",
+              "fontSize": 18,
+              "fontWeight": "normal"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "zgPVJ",
+          "name": "clr",
+          "width": "fill_container",
+          "height": 48,
+          "fill": "#FFFFFF",
+          "cornerRadius": 14,
+          "stroke": {
+            "thickness": 1,
+            "fill": "#E76F51"
+          },
+          "justifyContent": "center",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "II1Cl",
+              "fill": "#E76F51",
+              "content": "清空本地数据",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "normal"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
