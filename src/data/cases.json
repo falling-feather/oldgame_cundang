@@ -1,0 +1,222 @@
+[
+  {
+    "id": "c1",
+    "tag": "养生谣言",
+    "prompt": "短视频标题：喝醋能软化血管，每天一杯百病消。更可能是？",
+    "options": [
+      { "id": "rumor", "label": "谣言", "correct": true },
+      { "id": "scam", "label": "诈骗", "correct": false },
+      { "id": "real", "label": "可信科普", "correct": false }
+    ],
+    "explain": "醋酸不能清除血管斑块，过量还可能伤胃。"
+  },
+  {
+    "id": "c2",
+    "tag": "养老骗局",
+    "prompt": "群里说：一次性补缴几万元，马上能领高额养老金，钱打到私人账户。你会判断为？",
+    "options": [
+      { "id": "rumor", "label": "谣言", "correct": false },
+      { "id": "scam", "label": "诈骗", "correct": true },
+      { "id": "real", "label": "官方政策", "correct": false }
+    ],
+    "explain": "社保政策以官方窗口为准，私人账户收钱和高额承诺是高风险信号。"
+  },
+  {
+    "id": "c3",
+    "tag": "官方通报",
+    "prompt": "市医保局官网发布缴费截止时间，并附政府网站链接和咨询电话。更可能是？",
+    "options": [
+      { "id": "rumor", "label": "谣言", "correct": false },
+      { "id": "scam", "label": "诈骗", "correct": false },
+      { "id": "real", "label": "可信信息", "correct": true }
+    ],
+    "explain": "官方渠道、可核验链接和电话能提升可信度，但仍要确认域名。"
+  },
+  {
+    "id": "c4",
+    "tag": "惊悚标题",
+    "prompt": "标题：震惊！这种菜千万不能吃，已经害了上百人。没有来源和专家姓名。你会选？",
+    "options": [
+      { "id": "rumor", "label": "谣言", "correct": true },
+      { "id": "scam", "label": "诈骗", "correct": false },
+      { "id": "real", "label": "可信", "correct": false }
+    ],
+    "explain": "恐吓词加无来源，是典型谣言传播套路。"
+  },
+  {
+    "id": "c5",
+    "tag": "微波炉",
+    "prompt": "文章称：微波炉加热会释放剧毒，国家已经禁止使用。判断为？",
+    "options": [
+      { "id": "rumor", "label": "谣言", "correct": true },
+      { "id": "scam", "label": "诈骗", "correct": false },
+      { "id": "real", "label": "可信", "correct": false }
+    ],
+    "explain": "正规微波炉按说明使用是安全的，关键看容器材质是否适用。"
+  },
+  {
+    "id": "c6",
+    "tag": "转发赚钱",
+    "prompt": "链接承诺：转发到三个群即可领取现金红包，还要填写手机号和验证码。判断为？",
+    "options": [
+      { "id": "rumor", "label": "普通谣言", "correct": false },
+      { "id": "scam", "label": "诈骗或营销陷阱", "correct": true },
+      { "id": "real", "label": "真实福利", "correct": false }
+    ],
+    "explain": "诱导转发并索要验证码，风险远高于普通谣言，不要填写个人信息。"
+  },
+  {
+    "id": "c7",
+    "tag": "食品安全",
+    "prompt": "科普中国发文解释隔夜菜风险，附实验条件和专家说明。更可能是？",
+    "options": [
+      { "id": "rumor", "label": "谣言", "correct": false },
+      { "id": "scam", "label": "诈骗", "correct": false },
+      { "id": "real", "label": "可信科普", "correct": true }
+    ],
+    "explain": "权威科普会说明条件和证据，而不是简单吓人。"
+  },
+  {
+    "id": "c8",
+    "tag": "电话诈骗",
+    "prompt": "来电称孙子出车祸急需转账，并要求不要告诉家人。你会判断为？",
+    "options": [
+      { "id": "rumor", "label": "谣言", "correct": false },
+      { "id": "scam", "label": "诈骗", "correct": true },
+      { "id": "real", "label": "可信求助", "correct": false }
+    ],
+    "explain": "冒充亲属紧急用钱是经典诈骗，应先用已知号码核实。"
+  },
+  {
+    "id": "c9",
+    "tag": "食物相克",
+    "prompt": "视频说：柿子加螃蟹必定中毒，家族群都在转。判断为？",
+    "options": [
+      { "id": "rumor", "label": "谣言", "correct": true },
+      { "id": "scam", "label": "诈骗", "correct": false },
+      { "id": "real", "label": "可信", "correct": false }
+    ],
+    "explain": "正常新鲜食材适量食用，不会因“相克”必然中毒。"
+  },
+  {
+    "id": "c10",
+    "tag": "保健品",
+    "prompt": "直播称某胶囊可替代降压药，停药只吃它更安全。判断为？",
+    "options": [
+      { "id": "rumor", "label": "谣言", "correct": true },
+      { "id": "scam", "label": "诈骗", "correct": false },
+      { "id": "real", "label": "可信", "correct": false }
+    ],
+    "explain": "保健品不能替代处方药，擅自停药风险很高。"
+  },
+  {
+    "id": "c11",
+    "tag": "人社信息",
+    "prompt": "人社部门公众号推送养老金资格认证操作指南，附官方小程序。判断为？",
+    "options": [
+      { "id": "rumor", "label": "谣言", "correct": false },
+      { "id": "scam", "label": "诈骗", "correct": false },
+      { "id": "real", "label": "可信", "correct": true }
+    ],
+    "explain": "认准官方认证账号和正规小程序，不点陌生链接。"
+  },
+  {
+    "id": "c12",
+    "tag": "理财诈骗",
+    "prompt": "有人说“国家秘密扶助项目”，投资一万返十万，仅限老人。判断为？",
+    "options": [
+      { "id": "rumor", "label": "谣言", "correct": false },
+      { "id": "scam", "label": "诈骗", "correct": true },
+      { "id": "real", "label": "可信项目", "correct": false }
+    ],
+    "explain": "高额回报、国家名义和保密话术，是典型涉老诈骗。"
+  },
+  {
+    "id": "c13",
+    "tag": "地震云",
+    "prompt": "短视频说：今晚云彩像鱼鳞，明天必有大地震，赶紧囤物资。判断为？",
+    "options": [
+      { "id": "rumor", "label": "谣言", "correct": true },
+      { "id": "scam", "label": "诈骗", "correct": false },
+      { "id": "real", "label": "可信预警", "correct": false }
+    ],
+    "explain": "地震预警和信息发布以地震部门为准，云形不能可靠预测地震。"
+  },
+  {
+    "id": "c14",
+    "tag": "医保短信",
+    "prompt": "短信称医保卡即将停用，点击陌生链接填写银行卡和验证码恢复。判断为？",
+    "options": [
+      { "id": "rumor", "label": "谣言", "correct": false },
+      { "id": "scam", "label": "诈骗", "correct": true },
+      { "id": "real", "label": "官方通知", "correct": false }
+    ],
+    "explain": "医保业务以官方 App、官网或窗口为准，陌生链接和验证码非常危险。"
+  },
+  {
+    "id": "c15",
+    "tag": "公检法",
+    "prompt": "电话称你涉嫌洗钱，要求把存款转到“安全账户”并保密。判断为？",
+    "options": [
+      { "id": "rumor", "label": "谣言", "correct": false },
+      { "id": "scam", "label": "诈骗", "correct": true },
+      { "id": "real", "label": "可信执法", "correct": false }
+    ],
+    "explain": "公检法不会通过电话要求转账到安全账户，也不会要求对家人保密。"
+  },
+  {
+    "id": "c16",
+    "tag": "药品说明",
+    "prompt": "医院药师提醒：新药回家后请核对药名、剂量、次数和饭前饭后。判断为？",
+    "options": [
+      { "id": "rumor", "label": "谣言", "correct": false },
+      { "id": "scam", "label": "诈骗", "correct": false },
+      { "id": "real", "label": "可信提醒", "correct": true }
+    ],
+    "explain": "药品信息需要按医嘱和说明书核对，不清楚时问医生或药师。"
+  },
+  {
+    "id": "c17",
+    "tag": "免费体检",
+    "prompt": "小区讲座称免费体检后必须当场买高价保健品，否则病情会恶化。判断为？",
+    "options": [
+      { "id": "rumor", "label": "健康谣言", "correct": false },
+      { "id": "scam", "label": "涉老诈骗", "correct": true },
+      { "id": "real", "label": "可信义诊", "correct": false }
+    ],
+    "explain": "恐吓式推销高价保健品是常见涉老骗局，体检异常应去正规医疗机构。"
+  },
+  {
+    "id": "c18",
+    "tag": "天气预警",
+    "prompt": "市气象台官方账号发布暴雨黄色预警，附发布时间、影响区域和防范建议。判断为？",
+    "options": [
+      { "id": "rumor", "label": "谣言", "correct": false },
+      { "id": "scam", "label": "诈骗", "correct": false },
+      { "id": "real", "label": "可信信息", "correct": true }
+    ],
+    "explain": "官方账号、具体时间和防范建议是可信信息的重要线索。"
+  },
+  {
+    "id": "c19",
+    "tag": "短视频剪辑",
+    "prompt": "视频只截取领导讲话 8 秒，没有日期、地点和原文链接，却说政策已经全面改变。判断为？",
+    "options": [
+      { "id": "rumor", "label": "待核实谣言风险", "correct": true },
+      { "id": "scam", "label": "直接诈骗", "correct": false },
+      { "id": "real", "label": "可信政策", "correct": false }
+    ],
+    "explain": "短视频二次剪辑容易断章取义，政策变化应看原文和官方发布。"
+  },
+  {
+    "id": "c20",
+    "tag": "求助捐款",
+    "prompt": "朋友圈发起个人捐款，只有收款码，没有病历、平台备案或受助人核验。判断为？",
+    "options": [
+      { "id": "rumor", "label": "普通谣言", "correct": false },
+      { "id": "scam", "label": "高风险信息", "correct": true },
+      { "id": "real", "label": "可信公益", "correct": false }
+    ],
+    "explain": "只给个人收款码且缺少核验资料，容易被利用，先通过正规平台核实。"
+  }
+]
